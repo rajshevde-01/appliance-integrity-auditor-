@@ -1,0 +1,22 @@
+signatures:
+  zyxel:
+    cve_id: "CVE-2020-29583"
+    accounts:
+      - "zyfwp"
+    log_patterns:
+      - "User zyfwp logged in"
+      - "password changed for zyfwp"
+  zoho_sdp:
+    cve_id: "CVE-2019-8394"
+    upload_paths:
+      - "/jsp/Upload.jsp"
+      - "/restapi/"
+    suspicious_ext: 
+      - ".jsp"
+      - ".jspx"
+      - ".sh"
+  zoho_dc:
+    cve_id: "CVE-2020-10189"
+    patterns:
+      - "mdm/client/v1/"
+      - "java.lang.Runtime.exec"
